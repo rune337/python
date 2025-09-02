@@ -32,9 +32,9 @@ class Grep:
                    print(f"行番号:{lineno},{line}", end='')
                    
                elif self.word.lower() in line:
-                   print(f"行番号:{num},{line}", end='')
+                   print(f"行番号:{lineno},{line}", end='')
                elif self.word.upper() in line:
-                   print(f"行番号:{num},{line}", end='')
+                   print(f"行番号:{lineno},{line}", end='')
                    
            f.close()
            
